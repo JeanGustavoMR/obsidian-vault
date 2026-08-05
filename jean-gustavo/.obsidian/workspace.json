@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d846c67fddff71e0",
+        "id": "0418fb0a717dc53f",
         "type": "tabs",
         "children": [
           {
-            "id": "275026604d057bcd",
+            "id": "58ceb33738617731",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "jean/estudos-tecnicos/pos-eng-de-software/Aulas.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Aulas"
             }
           }
         ]
@@ -40,7 +44,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Explorador de arquivos"
+              "title": "Files"
             }
           },
           {
@@ -49,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "algorítimos",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -57,7 +61,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Procurar"
+              "title": "Search"
             }
           },
           {
@@ -74,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 303.5,
+    "collapsed": true
   },
   "right": {
     "id": "2b0f55e637df6540",
@@ -168,17 +173,64 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Abrir a troca rápida": false,
-      "graph:Abrir visualização em gráfico": false,
-      "canvas:Criar novo canvas": false,
-      "daily-notes:Abrir a nota de hoje": false,
-      "templates:Inserir modelo": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false
+      "obsidian-git:Open Git source control": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
-  "active": "584ba04f02b14ebc",
+  "active": "58ceb33738617731",
   "lastOpenFiles": [
-    "Bem-vindo.md"
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/build-tmp-napi-v8/Release/obj.target/tfjs_binding/binding",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/build-tmp-napi-v8/Release/obj.target/tfjs_binding",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/build-tmp-napi-v8/Release/obj.target",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/build-tmp-napi-v8/Release",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/build-tmp-napi-v8",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/deps/include/tensorflow/core/platform/ctstring_internal.h",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/deps/include/tensorflow/core/platform/ctstring.h",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/deps/include/tensorflow/c/eager/dlpack.h",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/deps/include/tensorflow/c/eager/c_api_experimental.h",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/deps/include/tensorflow/c/eager/c_api.h",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/deps/include/tensorflow/c/tf_tensor.h",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-core/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-backend-webgl/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-layers/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/core-js/modules/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-converter/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/core-js/web/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-backend-cpu/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/WINDOWS_TROUBLESHOOTING.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-node/DEVELOPMENT.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@tensorflow/tfjs-data/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/yargs/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/yargs/CHANGELOG.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/semver/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@mapbox/node-pre-gyp/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/google-protobuf/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@mapbox/node-pre-gyp/contributing.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/google-protobuf/LICENSE.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/@mapbox/node-pre-gyp/CHANGELOG.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/google-protobuf/LICENSE-asserts.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/readable-stream/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/readable-stream/GOVERNANCE.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/readable-stream/CONTRIBUTING.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/tar/README.md",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-00-template/node_modules/seedrandom/coverage/lcov-report/sort-arrow-sprite.png",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo05-ferramentas-de-IA-para-UI-UX/modulo-02/pix-app/imagem/extrato-pix.png",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-08-context7/nextjs-better-auth-demo/public/window.svg",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-08-context7/nextjs-better-auth-demo/public/vercel.svg",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-08-context7/nextjs-better-auth-demo/public/next.svg",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-08-context7/nextjs-better-auth-demo/public/globe.svg",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-08-context7/nextjs-better-auth-demo/public/file.svg",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-02-vencendo-qualquer-jogo/_template/src/assets/images/duck/black/top-right/2.png",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-02-vencendo-qualquer-jogo/_template/src/assets/images/duck/black/top-right/0.png",
+    "jean/estudos-tecnicos/pos-eng-de-software/engenharia-de-software-com-ia-aplicada/modulo01-fundamentos-de-ia-e-llms-para-programadores/exemplo-02-vencendo-qualquer-jogo/_template/src/assets/images/duck/black/top-right/1.png",
+    "Untitled.canvas"
   ]
 }
